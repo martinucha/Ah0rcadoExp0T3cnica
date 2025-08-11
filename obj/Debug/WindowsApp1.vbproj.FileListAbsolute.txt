@@ -1,0 +1,36 @@
+C:\Users\biond\source\repos\WindowsApp1\bin\Debug\WindowsApp1.exe.config
+C:\Users\biond\source\repos\WindowsApp1\bin\Debug\WindowsApp1.exe
+C:\Users\biond\source\repos\WindowsApp1\bin\Debug\WindowsApp1.pdb
+C:\Users\biond\source\repos\WindowsApp1\bin\Debug\WindowsApp1.xml
+C:\Users\biond\source\repos\WindowsApp1\obj\Debug\WindowsApp1.vbproj.AssemblyReference.cache
+C:\Users\biond\source\repos\WindowsApp1\obj\Debug\WindowsApp1.Form1.resources
+C:\Users\biond\source\repos\WindowsApp1\obj\Debug\WindowsApp1.Resources.resources
+C:\Users\biond\source\repos\WindowsApp1\obj\Debug\WindowsApp1.vbproj.GenerateResource.cache
+C:\Users\biond\source\repos\WindowsApp1\obj\Debug\WindowsApp1.vbproj.CoreCompileInputs.cache
+C:\Users\biond\source\repos\WindowsApp1\obj\Debug\WindowsApp1.exe
+C:\Users\biond\source\repos\WindowsApp1\obj\Debug\WindowsApp1.xml
+C:\Users\biond\source\repos\WindowsApp1\obj\Debug\WindowsApp1.pdb
+C:\Users\biond\Desktop\Proyecto ExpoTecnica\bin\Debug\WindowsApp1.exe.config
+C:\Users\biond\Desktop\Proyecto ExpoTecnica\bin\Debug\WindowsApp1.exe
+C:\Users\biond\Desktop\Proyecto ExpoTecnica\bin\Debug\WindowsApp1.pdb
+C:\Users\biond\Desktop\Proyecto ExpoTecnica\bin\Debug\WindowsApp1.xml
+C:\Users\biond\Desktop\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.vbproj.AssemblyReference.cache
+C:\Users\biond\Desktop\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.Form1.resources
+C:\Users\biond\Desktop\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.Resources.resources
+C:\Users\biond\Desktop\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.vbproj.GenerateResource.cache
+C:\Users\biond\Desktop\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.vbproj.CoreCompileInputs.cache
+C:\Users\biond\Desktop\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.exe
+C:\Users\biond\Desktop\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.xml
+C:\Users\biond\Desktop\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.pdb
+D:\Proyecto ExpoTecnica\bin\Debug\WindowsApp1.exe.config
+D:\Proyecto ExpoTecnica\bin\Debug\WindowsApp1.exe
+D:\Proyecto ExpoTecnica\bin\Debug\WindowsApp1.pdb
+D:\Proyecto ExpoTecnica\bin\Debug\WindowsApp1.xml
+D:\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.vbproj.AssemblyReference.cache
+D:\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.Form1.resources
+D:\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.Resources.resources
+D:\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.vbproj.GenerateResource.cache
+D:\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.vbproj.CoreCompileInputs.cache
+D:\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.exe
+D:\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.xml
+D:\Proyecto ExpoTecnica\obj\Debug\WindowsApp1.pdb
